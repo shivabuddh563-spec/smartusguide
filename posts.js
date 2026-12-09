@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "Best Free AI Tools for US College Students and Freelancers in 2027 (No Credit Card Required)",
+    url: "best-free-ai-tools-us-students-freelancers-2027.html",
+    category: "AI & Tech",
+    date: "Dec 9, 2026",
+    readTime: "8 min read",
+    excerpt: "Discover the best genuinely free AI tools for US college students and independent freelancers in 2027—covering research, writing, coding, and meetings."
+  },
+  {
     title: "Best High-Yield Savings Accounts in the USA for 2027 (FDIC-Insured Options Compared)",
     url: "best-high-yield-savings-accounts-usa-2027.html",
     category: "Personal Finance",
