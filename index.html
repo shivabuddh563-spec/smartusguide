@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartUSGuide — Practical Tech, AI & Money Guides for Americans</title>
+  <meta name="description" content="Independent, practical guides on free AI tools, personal finance software, and smart money-saving strategies tailored for everyday life in the United States." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://shivabuddh563-spec.github.io/smartusguide/" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --primary: #0f2942;
+      --accent: #1d4ed8;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: var(--primary); color: #fff; padding: 1rem 5%; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .nav-wrap { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .logo { font-size: 1.4rem; font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -0.5px; }
+    .logo span { color: #60a5fa; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.2rem; font-size: 0.95rem; font-weight: 500; }
+    nav a:hover { color: #fff; }
+    .hero { background: linear-gradient(135deg, #0f2942 0%, #1e3a8a 100%); color: #fff; padding: 3.5rem 5%; text-align: center; }
+    .hero h1 { font-size: 2.1rem; max-width: 750px; margin: 0 auto 0.8rem; line-height: 1.25; }
+    .hero p { color: #cbd5e1; max-width: 620px; margin: 0 auto 1.5rem; font-size: 1.05rem; }
+    .search-box { max-width: 480px; margin: auto; display: flex; gap: 0.5rem; }
+    .search-box input { flex: 1; padding: 0.75rem 1rem; border-radius: 6px; border: none; font-size: 1rem; }
+    .container { max-width: 1100px; margin: 2.5rem auto; padding: 0 5%; }
+    .filters { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
+    .filter-btn { background: #fff; border: 1px solid var(--border); padding: 0.45rem 1rem; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.88rem; color: var(--text); }
+    .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.4rem; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+    .badge { display: inline-block; background: #eff6ff; color: var(--accent); font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.75rem; }
+    .card h2 { font-size: 1.2rem; margin-bottom: 0.6rem; line-height: 1.35; }
+    .card h2 a { color: var(--primary); text-decoration: none; }
+    .card h2 a:hover { color: var(--accent); }
+    .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 1.2rem; }
+    .meta { font-size: 0.82rem; color: #94a3b8; border-top: 1px solid var(--border); padding-top: 0.8rem; display: flex; justify-content: space-between; }
+    footer { background: var(--primary); color: #cbd5e1; padding: 2.5rem 5%; margin-top: 4rem; font-size: 0.9rem; }
+    .footer-inner { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+    .footer-links a { color: #93c5fd; text-decoration: none; margin-right: 1.2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">Smart<span>US</span>Guide</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Smarter Tech, AI Tools & Personal Finance Guides for the US</h1>
+    <p>Unbiased reviews, free software alternatives, and practical step-by-step guides built to save Americans time and money.</p>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search guides (e.g., IRS tax, AI tools, budgeting)..." />
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="filters" id="categoryFilters">
+      <button class="filter-btn active" data-cat="All">All Guides</button>
+      <button class="filter-btn" data-cat="AI & Tech">AI & Tech</button>
+      <button class="filter-btn" data-cat="Personal Finance">Personal Finance</button>
+      <button class="filter-btn" data-cat="Career & Side Hustles">Career & Side Hustles</button>
+    </div>
+    <div class="grid" id="postsGrid"></div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>SmartUSGuide</strong> — Independent Consumer Tech & Finance Editorial.<br />
+        <span>&copy; 2026 SmartUSGuide. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="disclaimer.html">Editorial Disclaimer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script>
+    const grid = document.getElementById('postsGrid');
+    const searchInput = document.getElementById('searchInput');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    let activeCat = 'All';
+
+    function renderPosts() {
+      const q = searchInput.value.toLowerCase();
+      const filtered = BLOG_POSTS.filter(p => {
+        const matchCat = activeCat === 'All' || p.category === activeCat;
+        const matchText = p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q);
+        return matchCat && matchText;
+      });
+      grid.innerHTML = filtered.map(p => `
+        <article class="card">
+          <div>
+            <span class="badge">${p.category}</span>
+            <h2><a href="${p.url}">${p.title}</a></h2>
+            <p>${p.excerpt}</p>
+          </div>
+          <div class="meta">
+            <span>${p.date}</span>
+            <span>${p.readTime}</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCat = btn.dataset.cat;
+        renderPosts();
+      });
+    });
+
+    searchInput.addEventListener('input', renderPosts);
+    renderPosts();
+  </script>
+</body>
+  </html>
+  
