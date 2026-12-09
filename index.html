@@ -8,6 +8,7 @@
   <meta name="description" content="Independent, practical guides on free AI tools, personal finance software, and smart money-saving strategies tailored for everyday life in the United States." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://shivabuddh563-spec.github.io/smartusguide/" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2942'/><text x='50' y='66' font-size='52' font-family='Arial' font-weight='bold' fill='%2360a5fa' text-anchor='middle'>S</text></svg>" />
   <style>
     :root {
       --bg: #f8fafc;
@@ -26,20 +27,36 @@
     .logo span { color: #60a5fa; }
     nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.2rem; font-size: 0.95rem; font-weight: 500; }
     nav a:hover { color: #fff; }
-    .hero { background: linear-gradient(135deg, #0f2942 0%, #1e3a8a 100%); color: #fff; padding: 3.5rem 5%; text-align: center; }
-    .hero h1 { font-size: 2.1rem; max-width: 750px; margin: 0 auto 0.8rem; line-height: 1.25; }
-    .hero p { color: #cbd5e1; max-width: 620px; margin: 0 auto 1.5rem; font-size: 1.05rem; }
+    .hero { background: linear-gradient(135deg, #0f2942 0%, #1e3a8a 100%); color: #fff; padding: 3.2rem 5%; text-align: center; }
+    .hero h1 { font-size: 2rem; max-width: 750px; margin: 0 auto 0.8rem; line-height: 1.25; }
+    .hero p { color: #cbd5e1; max-width: 620px; margin: 0 auto 1.5rem; font-size: 1.02rem; }
     .search-box { max-width: 480px; margin: auto; display: flex; gap: 0.5rem; }
     .search-box input { flex: 1; padding: 0.75rem 1rem; border-radius: 6px; border: none; font-size: 1rem; }
-    .container { max-width: 1100px; margin: 2.5rem auto; padding: 0 5%; }
+    .container { max-width: 1100px; margin: 2.2rem auto; padding: 0 5%; }
     .filters { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
     .filter-btn { background: #fff; border: 1px solid var(--border); padding: 0.45rem 1rem; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.88rem; color: var(--text); }
     .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.4rem; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s ease, box-shadow 0.15s ease; }
-    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
-    .badge { display: inline-block; background: #eff6ff; color: var(--accent); font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 4px; text-transform: uppercase; margin-bottom: 0.75rem; }
-    .card h2 { font-size: 1.2rem; margin-bottom: 0.6rem; line-height: 1.35; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.06); }
+
+    /* Card Top Visual Banner */
+    .card-banner {
+      padding: 1.25rem 1.4rem;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 108px;
+    }
+    .banner-finance { background: linear-gradient(135deg, #0f2942 0%, #1e40af 100%); }
+    .banner-ai { background: linear-gradient(135deg, #1e1b4b 0%, #2563eb 100%); }
+    .banner-career { background: linear-gradient(135deg, #064e3b 0%, #0284c7 100%); }
+    .card-banner-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; background: rgba(255,255,255,0.18); padding: 0.25rem 0.6rem; border-radius: 4px; display: inline-block; }
+    .card-banner-year { font-size: 1.45rem; font-weight: 800; opacity: 0.9; }
+
+    .card-body { padding: 1.3rem 1.4rem 1.4rem; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
+    .card h2 { font-size: 1.18rem; margin-bottom: 0.6rem; line-height: 1.35; }
     .card h2 a { color: var(--primary); text-decoration: none; }
     .card h2 a:hover { color: var(--accent); }
     .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 1.2rem; }
@@ -102,6 +119,12 @@
     const filterBtns = document.querySelectorAll('.filter-btn');
     let activeCat = 'All';
 
+    function getBannerStyle(cat) {
+      if (cat === 'AI & Tech') return { cls: 'banner-ai', icon: '⚡' };
+      if (cat === 'Career & Side Hustles') return { cls: 'banner-career', icon: '💼' };
+      return { cls: 'banner-finance', icon: '💵' };
+    }
+
     function renderPosts() {
       const q = searchInput.value.toLowerCase();
       const filtered = BLOG_POSTS.filter(p => {
@@ -109,19 +132,28 @@
         const matchText = p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q);
         return matchCat && matchText;
       });
-      grid.innerHTML = filtered.map(p => `
+      grid.innerHTML = filtered.map(p => {
+        const b = getBannerStyle(p.category);
+        return `
         <article class="card">
-          <div>
-            <span class="badge">${p.category}</span>
-            <h2><a href="${p.url}">${p.title}</a></h2>
-            <p>${p.excerpt}</p>
-          </div>
-          <div class="meta">
-            <span>${p.date}</span>
-            <span>${p.readTime}</span>
+          <a href="${p.url}" style="text-decoration:none;">
+            <div class="card-banner ${b.cls}">
+              <span class="card-banner-label">${p.category}</span>
+              <span class="card-banner-year">${b.icon} 2027</span>
+            </div>
+          </a>
+          <div class="card-body">
+            <div>
+              <h2><a href="${p.url}">${p.title}</a></h2>
+              <p>${p.excerpt}</p>
+            </div>
+            <div class="meta">
+              <span>${p.date}</span>
+              <span>${p.readTime}</span>
+            </div>
           </div>
         </article>
-      `).join('');
+      `}).join('');
     }
 
     filterBtns.forEach(btn => {
@@ -137,5 +169,4 @@
     renderPosts();
   </script>
 </body>
-                                                              </html>
-                                                              
+</html>
