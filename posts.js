@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "Best Free Budgeting Apps in the USA for 2027 (Top Mint Alternatives Compared)",
+    url: "best-free-budgeting-apps-usa-2027.html",
+    category: "Personal Finance",
+    date: "Dec 10, 2026",
+    readTime: "8 min read",
+    excerpt: "Compare the best free budgeting apps in the United States for 2027—including Empower, Credit Karma, Goodbudget, and EveryDollar for zero-cost expense tracking."
+  },
+  {
     title: "Best Free AI Resume Builders & Cover Letter Generators in the USA (2027 Guide)",
     url: "best-free-ai-resume-builders-usa-2027.html",
     category: "AI & Tech",
