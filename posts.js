@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "Best Free AI Resume Builders & Cover Letter Generators in the USA (2027 Guide)",
+    url: "best-free-ai-resume-builders-usa-2027.html",
+    category: "AI & Tech",
+    date: "Dec 10, 2026",
+    readTime: "8 min read",
+    excerpt: "Compare the best genuinely free AI resume builders and ATS-friendly cover letter generators in the United States for 2027—no hidden paywalls before download."
+  },
+  {
     title: "Best No-Annual-Fee Credit Cards for Beginners & Students in the USA (2027 Guide)",
     url: "best-no-annual-fee-credit-cards-usa-2027.html",
     category: "Personal Finance",
