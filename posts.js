@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "Best No-Annual-Fee Credit Cards for Beginners & Students in the USA (2027 Guide)",
+    url: "best-no-annual-fee-credit-cards-usa-2027.html",
+    category: "Personal Finance",
+    date: "Dec 10, 2026",
+    readTime: "8 min read",
+    excerpt: "Compare the best no-annual-fee credit cards in the United States for 2027—built for college students, first-time cardholders, and everyday cashback rewards."
+  },
+  {
     title: "Legitimate Work-From-Home Side Hustles in the USA for 2027 (No Experience Required)",
     url: "legitimate-work-from-home-side-hustles-usa-2027.html",
     category: "Career & Side Hustles",
