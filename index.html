@@ -3,67 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="google-site-verification" content="tulqXCEVktBL7jT2zucIert9_k1P6L0HHz25jkPJ0fc" />
-  <title>SmartUSGuide — Practical Tech, AI & Money Guides for Americans</title>
-  <meta name="description" content="Independent, practical guides on free AI tools, personal finance software, and smart money-saving strategies tailored for everyday life in the United States." />
+  <title>SmartUSGuide — Practical US Personal Finance, AI &amp; Remote Career Guides (2027)</title>
+  <meta name="description" content="Independent, research-backed guides on US credit cards, high-yield savings, free tax software, AI tools, and legitimate remote side hustles for 2027." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://shivabuddh563-spec.github.io/smartusguide/" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2942'/><text x='50' y='66' font-size='52' font-family='Arial' font-weight='bold' fill='%2360a5fa' text-anchor='middle'>S</text></svg>" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
       --primary: #0f2942;
       --accent: #1d4ed8;
+      --bg: #f8fafc;
       --text: #1e293b;
       --muted: #64748b;
       --border: #e2e8f0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    header { background: var(--primary); color: #fff; padding: 1rem 5%; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
-    .nav-wrap { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
-    .logo { font-size: 1.4rem; font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -0.5px; }
+    header { background: var(--primary); color: #fff; padding: 1rem 5%; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    .nav-wrap { max-width: 1060px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
+    .logo { font-size: 1.45rem; font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -0.5px; }
     .logo span { color: #60a5fa; }
     nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.2rem; font-size: 0.95rem; font-weight: 500; }
     nav a:hover { color: #fff; }
-    .hero { background: linear-gradient(135deg, #0f2942 0%, #1e3a8a 100%); color: #fff; padding: 3.2rem 5%; text-align: center; }
-    .hero h1 { font-size: 2rem; max-width: 750px; margin: 0 auto 0.8rem; line-height: 1.25; }
-    .hero p { color: #cbd5e1; max-width: 620px; margin: 0 auto 1.5rem; font-size: 1.02rem; }
-    .search-box { max-width: 480px; margin: auto; display: flex; gap: 0.5rem; }
-    .search-box input { flex: 1; padding: 0.75rem 1rem; border-radius: 6px; border: none; font-size: 1rem; }
-    .container { max-width: 1100px; margin: 2.2rem auto; padding: 0 5%; }
-    .filters { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
-    .filter-btn { background: #fff; border: 1px solid var(--border); padding: 0.45rem 1rem; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.88rem; color: var(--text); }
-    .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .hero { background: linear-gradient(135deg, #0f2942 0%, #1e3a8a 100%); color: #fff; padding: 3rem 5%; text-align: center; }
+    .hero h1 { font-size: 2.1rem; max-width: 760px; margin: 0 auto 0.75rem; line-height: 1.25; }
+    .hero p { color: #cbd5e1; max-width: 640px; margin: 0 auto; font-size: 1.05rem; }
+
+    .container { max-width: 1060px; margin: 2rem auto; padding: 0 5%; }
+    .filters { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
+    .filter-btn { background: #fff; border: 1px solid var(--border); padding: 0.45rem 1rem; border-radius: 999px; font-size: 0.9rem; font-weight: 600; color: var(--text); cursor: pointer; transition: all 0.2s; }
+    .filter-btn.active, .filter-btn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s ease, box-shadow 0.15s ease; }
-    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.06); }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; text-decoration: none; color: inherit; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(15,41,66,0.08); border-color: #93c5fd; }
 
-    /* Card Top Visual Banner */
-    .card-banner {
-      padding: 1.25rem 1.4rem;
-      color: #fff;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      min-height: 108px;
-    }
-    .banner-finance { background: linear-gradient(135deg, #0f2942 0%, #1e40af 100%); }
-    .banner-ai { background: linear-gradient(135deg, #1e1b4b 0%, #2563eb 100%); }
-    .banner-career { background: linear-gradient(135deg, #064e3b 0%, #0284c7 100%); }
-    .card-banner-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; background: rgba(255,255,255,0.18); padding: 0.25rem 0.6rem; border-radius: 4px; display: inline-block; }
-    .card-banner-year { font-size: 1.45rem; font-weight: 800; opacity: 0.9; }
+    .card-banner { padding: 1.35rem 1.4rem; color: #fff; display: flex; justify-content: space-between; align-items: center; min-height: 92px; position: relative; overflow: hidden; }
+    .card-banner::after { content: ""; position: absolute; right: -18px; bottom: -22px; width: 95px; height: 95px; border-radius: 50%; background: rgba(255,255,255,0.08); }
+    .theme-emerald { background: linear-gradient(135deg, #064e3b 0%, #059669 100%); }
+    .theme-blue { background: linear-gradient(135deg, #0f2942 0%, #1d4ed8 100%); }
+    .theme-teal { background: linear-gradient(135deg, #134e4a 0%, #0d9488 100%); }
+    .theme-indigo { background: linear-gradient(135deg, #312e81 0%, #6d28d9 100%); }
+    .theme-violet { background: linear-gradient(135deg, #1e1b4b 0%, #4f46e5 100%); }
+    .theme-amber { background: linear-gradient(135deg, #78350f 0%, #d97706 100%); }
 
-    .card-body { padding: 1.3rem 1.4rem 1.4rem; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
-    .card h2 { font-size: 1.18rem; margin-bottom: 0.6rem; line-height: 1.35; }
-    .card h2 a { color: var(--primary); text-decoration: none; }
-    .card h2 a:hover { color: var(--accent); }
-    .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 1.2rem; }
-    .meta { font-size: 0.82rem; color: #94a3b8; border-top: 1px solid var(--border); padding-top: 0.8rem; display: flex; justify-content: space-between; }
-    footer { background: var(--primary); color: #cbd5e1; padding: 2.5rem 5%; margin-top: 4rem; font-size: 0.9rem; }
-    .footer-inner { max-width: 1100px; margin: auto; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
-    .footer-links a { color: #93c5fd; text-decoration: none; margin-right: 1.2rem; }
+    .banner-cat { background: rgba(255,255,255,0.18); backdrop-filter: blur(4px); font-size: 0.72rem; font-weight: 700; padding: 0.28rem 0.65rem; border-radius: 5px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .banner-right { display: flex; align-items: center; gap: 0.45rem; font-size: 1.35rem; font-weight: 800; z-index: 1; }
+    .banner-year { font-size: 0.82rem; background: rgba(0,0,0,0.22); padding: 0.2rem 0.5rem; border-radius: 4px; }
+
+    .card-body { padding: 1.4rem; display: flex; flex-direction: column; flex-grow: 1; }
+    .card h2 { font-size: 1.18rem; color: var(--primary); margin-bottom: 0.6rem; line-height: 1.35; }
+    .card p { font-size: 0.93rem; color: var(--muted); flex-grow: 1; margin-bottom: 1.1rem; }
+    .card-meta { font-size: 0.82rem; color: #94a3b8; display: flex; justify-content: space-between; border-top: 1px solid var(--border); padding-top: 0.75rem; }
+
+    footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 2rem 5%; margin-top: 3.5rem; font-size: 0.9rem; }
+    footer a { color: #93c5fd; text-decoration: none; margin: 0 0.8rem; }
+    @media (max-width: 600px) { .hero h1 { font-size: 1.65rem; } }
   </style>
 </head>
 <body>
@@ -80,93 +76,83 @@
   </header>
 
   <section class="hero">
-    <h1>Smarter Tech, AI Tools & Personal Finance Guides for the US</h1>
-    <p>Unbiased reviews, free software alternatives, and practical step-by-step guides built to save Americans time and money.</p>
-    <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Search guides (e.g., IRS tax, AI tools, budgeting)..." />
-    </div>
+    <h1>Smart Money, Tax &amp; AI Guides for Americans</h1>
+    <p>Clear, no-fluff comparisons on US credit cards, high-yield savings, tax tools, and practical AI workflows updated for 2027.</p>
   </section>
 
   <main class="container">
-    <div class="filters" id="categoryFilters">
+    <div class="filters" id="filterBar">
       <button class="filter-btn active" data-cat="All">All Guides</button>
-      <button class="filter-btn" data-cat="AI & Tech">AI & Tech</button>
       <button class="filter-btn" data-cat="Personal Finance">Personal Finance</button>
-      <button class="filter-btn" data-cat="Career & Side Hustles">Career & Side Hustles</button>
+      <button class="filter-btn" data-cat="AI & Tech">AI &amp; Tech</button>
+      <button class="filter-btn" data-cat="Career & Side Hustles">Career &amp; Side Hustles</button>
     </div>
     <div class="grid" id="postsGrid"></div>
   </main>
 
   <footer>
-    <div class="footer-inner">
-      <div>
-        <strong>SmartUSGuide</strong> — Independent Consumer Tech & Finance Editorial.<br />
-        <span>&copy; 2026 SmartUSGuide. All rights reserved.</span>
-      </div>
-      <div class="footer-links">
-        <a href="about.html">About Us</a>
-        <a href="contact.html">Contact</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="disclaimer.html">Editorial Disclaimer</a>
-      </div>
+    <div>&copy; 2026 SmartUSGuide. All rights reserved.</div>
+    <div style="margin-top:0.5rem;">
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
     </div>
   </footer>
 
   <script src="posts.js"></script>
   <script>
-    const grid = document.getElementById('postsGrid');
-    const searchInput = document.getElementById('searchInput');
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    let activeCat = 'All';
+    const grid = document.getElementById("postsGrid");
+    const buttons = document.querySelectorAll(".filter-btn");
 
-    function getBannerStyle(cat) {
-      if (cat === 'AI & Tech') return { cls: 'banner-ai', icon: '⚡' };
-      if (cat === 'Career & Side Hustles') return { cls: 'banner-career', icon: '💼' };
-      return { cls: 'banner-finance', icon: '💵' };
+    function getBannerStyle(post) {
+      const t = post.title.toLowerCase();
+      if (t.includes("budget")) return { theme: "theme-emerald", icon: "📊" };
+      if (t.includes("resume")) return { theme: "theme-indigo", icon: "📄" };
+      if (t.includes("credit card")) return { theme: "theme-blue", icon: "💳" };
+      if (t.includes("side hustle") || post.category === "Career & Side Hustles") return { theme: "theme-amber", icon: "💼" };
+      if (t.includes("ai") || post.category === "AI & Tech") return { theme: "theme-violet", icon: "🤖" };
+      if (t.includes("savings")) return { theme: "theme-teal", icon: "🏦" };
+      if (t.includes("tax")) return { theme: "theme-emerald", icon: "🧾" };
+      return { theme: "theme-blue", icon: "📘" };
     }
 
-    function renderPosts() {
-      const q = searchInput.value.toLowerCase();
-      const filtered = BLOG_POSTS.filter(p => {
-        const matchCat = activeCat === 'All' || p.category === activeCat;
-        const matchText = p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q);
-        return matchCat && matchText;
-      });
-      grid.innerHTML = filtered.map(p => {
-        const b = getBannerStyle(p.category);
+    function renderPosts(category) {
+      const filtered = category === "All" ? BLOG_POSTS : BLOG_POSTS.filter(p => p.category === category);
+      grid.innerHTML = filtered.map(post => {
+        const style = getBannerStyle(post);
         return `
-        <article class="card">
-          <a href="${p.url}" style="text-decoration:none;">
-            <div class="card-banner ${b.cls}">
-              <span class="card-banner-label">${p.category}</span>
-              <span class="card-banner-year">${b.icon} 2027</span>
+          <a class="card" href="${post.url}">
+            <div class="card-banner ${style.theme}">
+              <span class="banner-cat">${post.category}</span>
+              <div class="banner-right">
+                <span>${style.icon}</span>
+                <span class="banner-year">2027</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <h2>${post.title}</h2>
+              <p>${post.excerpt}</p>
+              <div class="card-meta">
+                <span>${post.date}</span>
+                <span>${post.readTime}</span>
+              </div>
             </div>
           </a>
-          <div class="card-body">
-            <div>
-              <h2><a href="${p.url}">${p.title}</a></h2>
-              <p>${p.excerpt}</p>
-            </div>
-            <div class="meta">
-              <span>${p.date}</span>
-              <span>${p.readTime}</span>
-            </div>
-          </div>
-        </article>
-      `}).join('');
+        `;
+      }).join("");
     }
 
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeCat = btn.dataset.cat;
-        renderPosts();
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderPosts(btn.dataset.cat);
       });
     });
 
-    searchInput.addEventListener('input', renderPosts);
-    renderPosts();
+    renderPosts("All");
   </script>
 </body>
-</html>
+  </html>
+  
