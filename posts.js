@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "How to Make Your First $1,200/Month Freelancing From Home in the USA (2027 Guide)",
+    url: "how-to-make-first-1200-month-freelancing-usa-2027.html",
+    category: "Career & Side Hustles",
+    date: "Dec 12, 2026",
+    readTime: "8 min read",
+    excerpt: "A realistic 30-day roadmap to earning your first $1,200/month freelancing from home in the United States in 2027—covering high-demand beginner services, pricing, and landing first clients."
+  },
+  {
     title: "I Replaced $120/Month in Paid Subscriptions With These 6 Free AI Tools (2027 Guide)",
     url: "replaced-paid-subscriptions-free-ai-tools-2027.html",
     category: "AI & Tech",
@@ -96,3 +104,4 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season—without hidden upgrade fees."
   }
 ];
+    
