@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "How to Pay Off $10,000 in Credit Card Debt Fast in 2027 (3 Proven Methods Compared)",
+    url: "how-to-pay-off-10000-credit-card-debt-2027.html",
+    category: "Personal Finance",
+    date: "Dec 12, 2026",
+    readTime: "8 min read",
+    excerpt: "Stuck paying minimums on $10,000 in credit card debt? Compare 3 realistic payoff paths for 2027—Debt Avalanche, 0% APR Balance Transfer, and Fixed Consolidation Loans—with real dollar math."
+  },
+  {
     title: "Best AI Meeting Note Takers & Transcription Tools in the USA (2027 Guide)",
     url: "best-ai-meeting-note-takers-usa-2027.html",
     category: "AI & Tech",
@@ -80,3 +88,4 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season—without hidden upgrade fees."
   }
 ];
+    
