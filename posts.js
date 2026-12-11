@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "Best AI Meeting Note Takers & Transcription Tools in the USA (2027 Guide)",
+    url: "best-ai-meeting-note-takers-usa-2027.html",
+    category: "AI & Tech",
+    date: "Dec 11, 2026",
+    readTime: "8 min read",
+    excerpt: "Compare the best AI meeting note takers and transcription apps for US remote teams, freelancers, and students in 2027—including Otter.ai, Fireflies.ai, Granola, and Fathom."
+  },
+  {
     title: "Best Personal Loans for Debt Consolidation in the USA (2027 Guide)",
     url: "best-personal-loans-debt-consolidation-usa-2027.html",
     category: "Personal Finance",
@@ -72,4 +80,3 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season—without hidden upgrade fees."
   }
 ];
-    
