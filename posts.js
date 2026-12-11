@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "Best Personal Loans for Debt Consolidation in the USA (2027 Guide)",
+    url: "best-personal-loans-debt-consolidation-usa-2027.html",
+    category: "Personal Finance",
+    date: "Dec 11, 2026",
+    readTime: "8 min read",
+    excerpt: "Compare the best personal loans for debt consolidation in the United States for 2027—looking at fixed APR ranges, origination fees, direct creditor payoff, and credit score requirements."
+  },
+  {
     title: "Best Remote Entry-Level Jobs Hiring in the USA for 2027 (No Degree Required)",
     url: "best-remote-entry-level-jobs-usa-2027.html",
     category: "Career & Side Hustles",
@@ -64,4 +72,4 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season—without hidden upgrade fees."
   }
 ];
-  
+    
