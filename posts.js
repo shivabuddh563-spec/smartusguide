@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "I Replaced $120/Month in Paid Subscriptions With These 6 Free AI Tools (2027 Guide)",
+    url: "replaced-paid-subscriptions-free-ai-tools-2027.html",
+    category: "AI & Tech",
+    date: "Dec 12, 2026",
+    readTime: "8 min read",
+    excerpt: "Paying $20/month each for five different AI apps? See how 6 genuinely free AI tools replace expensive subscriptions for writing, research, design, audio, and coding in 2027."
+  },
+  {
     title: "How to Pay Off $10,000 in Credit Card Debt Fast in 2027 (3 Proven Methods Compared)",
     url: "how-to-pay-off-10000-credit-card-debt-2027.html",
     category: "Personal Finance",
@@ -88,4 +96,3 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season—without hidden upgrade fees."
   }
 ];
-    
