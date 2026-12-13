@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "How I Landed 5 Remote Job Interviews in 14 Days Without Paying a Career Coach (2027 Guide)",
+    url: "land-remote-job-interviews-14-days-usa-2027.html",
+    category: "Career & Side Hustles",
+    date: "Dec 13, 2026",
+    readTime: "8 min read",
+    excerpt: "Applied to 100+ remote US jobs on LinkedIn and heard nothing back? Follow a practical 14-day application and outreach system that turns cold applications into real interviews in 2027."
+  },
+  {
     title: "How I Cut My Daily Email & Admin Work From 3 Hours to 25 Minutes Using Free AI (2027 Guide)",
     url: "cut-daily-email-admin-work-free-ai-2027.html",
     category: "AI & Tech",
@@ -120,4 +128,4 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season—without hidden upgrade fees."
   }
 ];
-    
+  
