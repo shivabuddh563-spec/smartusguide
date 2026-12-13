@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
   {
+    title: "How to Raise Your Credit Score by 80+ Points in 90 Days (2027 Step-by-Step Guide)",
+    url: "how-to-raise-credit-score-80-points-90-days-2027.html",
+    category: "Personal Finance",
+    date: "Dec 13, 2026",
+    readTime: "8 min read",
+    excerpt: "Need a higher FICO score before applying for a car loan, apartment, or lower-APR card? Follow 5 proven US credit-building moves that can lift your score within 30 to 90 days."
+  },
+  {
     title: "How to Make Your First $1,200/Month Freelancing From Home in the USA (2027 Guide)",
     url: "how-to-make-first-1200-month-freelancing-usa-2027.html",
     category: "Career & Side Hustles",
