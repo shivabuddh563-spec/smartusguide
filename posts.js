@@ -1,12 +1,19 @@
 const BLOG_POSTS = [
  {
+  title: "How to Build a 750 Credit Score From Scratch in the US (2027 Roadmap)",
+  url: "how-to-build-750-credit-score-from-scratch-us-2027.html",
+  category: "Credit & Banking",
+  date: "2026-12-14",
+  excerpt: "Step-by-step 18-month roadmap to building a 750+ FICO score in the US using secured credit cards, credit-builder loans, and statement closing date rules."
+},
+{
   title: "Best No-Annual-Fee Cashback Credit Cards in the US (2027 Guide)",
   url: "best-no-annual-fee-cashback-credit-cards-us-2027.html",
   category: "Personal Finance",
   date: "2026-12-14",
   excerpt: "Compare the top 2% flat-rate and 3%–5% category no-annual-fee cashback credit cards in the US for 2027, including APR offers and two-card wallet strategies."
 },
- {
+{
     title: "How I Landed 5 Remote Job Interviews in 14 Days Without Paying a Career Coach (2027 Guide)",
     url: "land-remote-job-interviews-14-days-usa-2027.html",
     category: "Career & Side Hustles",
