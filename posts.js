@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
- {
+{
+  title: "Best High-Yield Savings Accounts in the US (2027 Comparison)",
+  url: "best-high-yield-savings-accounts-us-2027.html",
+  category: "US Banking",
+  date: "2026-12-14",
+  excerpt: "Compare top FDIC-insured US high-yield savings accounts for 2027, including SoFi, Ally, Marcus, and Capital One 360, plus after-tax yield math."
+},
+{
   title: "How to Build a 750 Credit Score From Scratch in the US (2027 Roadmap)",
   url: "how-to-build-750-credit-score-from-scratch-us-2027.html",
   category: "Credit & Banking",
