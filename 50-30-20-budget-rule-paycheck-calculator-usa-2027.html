@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The 50/30/20 Budget Rule in 2027: How to Split a US Paycheck (+ Calculator) | SmartUSGuide</title>
+  <meta name="description" content="Learn how the 50/30/20 budget rule works on a real 2027 US after-tax paycheck. Includes an interactive paycheck splitter calculator, a Denver household example, and high-rent adjustments." />
+  <link rel="canonical" href="https://shivabuddh563-spec.github.io/smartusguide/50-30-20-budget-rule-paycheck-calculator-usa-2027.html" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+      --green: #15803d;
+      --green-bg: #f0fdf4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 16px 20px;
+      border-bottom: 3px solid var(--accent);
+    }
+    .nav-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.2rem;
+    }
+    .nav-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 0.92rem;
+    }
+    .nav-links a:hover { color: #fff; }
+    main {
+      max-width: 820px;
+      margin: 28px auto;
+      background: var(--card);
+      padding: 32px 28px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.25;
+      color: var(--primary);
+      margin: 12px 0 10px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 1.4rem;
+      color: var(--primary);
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    p { margin: 0 0 16px; }
+    a { color: var(--accent); text-decoration: underline; }
+    .calc-box {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 26px 0;
+    }
+    .calc-box h3 { margin-top: 0; color: var(--primary); }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .field label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--primary);
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: 8px;
+      font-size: 1rem;
+      background: #fff;
+    }
+    .calc-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .calc-btn:hover { background: #1d4ed8; }
+    .calc-result {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: #fff;
+      border-left: 4px solid var(--green);
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .example-box {
+      background: var(--green-bg);
+      border: 1px solid #bbf7d0;
+      border-left: 4px solid var(--green);
+      padding: 16px 18px;
+      border-radius: 8px;
+      margin: 22px 0;
+    }
+    .table-wrap { overflow-x: auto; margin: 22px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+    }
+    th { background: var(--primary); color: #fff; }
+    tr:nth-child(even) td { background: #f8fafc; }
+    ul, ol { padding-left: 22px; margin-bottom: 18px; }
+    li { margin-bottom: 8px; }
+    .related-box {
+      margin-top: 36px;
+      padding: 20px;
+      background: #f1f5f9;
+      border-radius: 10px;
+    }
+    .related-box h3 { margin-top: 0; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 24px 16px 40px;
+    }
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      main { padding: 22px 16px; margin: 14px; }
+      h1 { font-size: 1.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">SmartUSGuide</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <span class="badge">US Paycheck &amp; Budgeting • 2027</span>
+    <h1>The 50/30/20 Budget Rule in 2027: How to Split a US Paycheck (+ Calculator)</h1>
+    <div class="meta">Updated for 2027 US Living Costs • 6 min read • By SmartUSGuide Editorial Team</div>
+
+    <p>Most budgeting apps fail within three weeks because tracking every $4 coffee across 18 spreadsheet categories feels like a second full-time job. The <strong>50/30/20 budget rule</strong> stays popular across the United States because it gives your paycheck just three clear buckets: <strong>50% for Needs, 30% for Wants, and 20% for Savings &amp; Debt Payoff</strong>.</p>
+
+    <p>One detail trips up beginners: those percentages apply to your <strong>after-tax take-home pay</strong> (what actually lands in your checking account), not your gross offer letter salary. Enter your monthly take-home pay below to see your exact 2027 split.</p>
+
+    <div class="calc-box">
+      <h3>2027 US Paycheck 50/30/20 Splitter Calculator</h3>
+      <div class="calc-grid">
+        <div class="field">
+          <label for="netPay">Monthly After-Tax Take-Home Pay ($)</label>
+          <input type="number" id="netPay" value="4600" min="500" />
+        </div>
+        <div class="field">
+          <label for="costMode">Cost-of-Living Mode</label>
+          <select id="costMode">
+            <option value="standard" selected>Standard 50 / 30 / 20 Split</option>
+            <option value="highrent">High-Rent City Split (60 / 20 / 20)</option>
+          </select>
+        </div>
+      </div>
+      <button type="button" class="calc-btn" onclick="calcSplit()">Split My Paycheck</button>
+      <div class="calc-result" id="splitResult">
+        <strong>50% Essential Needs:</strong> $2,300/month<br />
+        <strong>30% Flexible Wants:</strong> $1,380/month<br />
+        <strong>20% Savings &amp; Extra Debt Payoff:</strong> $920/month
+      </div>
+    </div>
+
+    <h2>What Goes Into Each of the Three Buckets?</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Bucket</th>
+            <th>Target Share</th>
+            <th>What Counts Here</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Essential Needs</strong></td>
+            <td>50% of net pay</td>
+            <td>Rent or mortgage, utilities, basic groceries, health insurance, auto/transit costs, and minimum debt payments.</td>
+          </tr>
+          <tr>
+            <td><strong>Flexible Wants</strong></td>
+            <td>30% of net pay</td>
+            <td>Dining out, weekend travel, streaming or app subscriptions, gym memberships, and non-essential shopping.</td>
+          </tr>
+          <tr>
+            <td><strong>Savings &amp; Debt Payoff</strong></td>
+            <td>20% of net pay</td>
+            <td>High-yield emergency savings, Roth IRA contributions, and extra payments above minimums on high-APR credit cards.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Real-Life US Paycheck Example: Elena in Denver, Colorado</h2>
+    <p>Meet Elena, a 27-year-old remote data coordinator earning roughly <strong>$68,000 gross</strong>, which works out to about <strong>$4,600/month after taxes</strong> and health insurance deductions. Instead of guessing where her money goes each Friday, she routes her paycheck automatically on payday:</p>
+
+    <div class="example-box">
+      <strong>Elena’s $4,600 Monthly Paycheck Breakdown:</strong>
+      <ul>
+        <li><strong>Needs ($2,300 — 50%):</strong> $1,520 rent, $190 electric/internet/phone, $360 groceries, and $230 car insurance/gas.</li>
+        <li><strong>Wants ($1,380 — 30%):</strong> Restaurants, concerts, weekend trips, and hobbies—plus she freed up $95/month here by switching to <a href="replaced-paid-subscriptions-free-ai-tools-2027.html">free AI productivity tools</a> instead of paid apps.</li>
+        <li><strong>Savings &amp; Future ($920 — 20%):</strong> Elena sends $500/month into an FDIC-insured account from our <a href="best-high-yield-savings-accounts-usa-2027.html">best high-yield savings accounts list</a> until she hits her target in our <a href="emergency-fund-calculator-rule-usa-2027.html">2027 emergency fund calculator</a>, and puts the remaining $420/month into her <a href="roth-ira-vs-401k-beginners-usa-2027.html">Roth IRA retirement bucket</a>.</li>
+      </ul>
+      <p style="margin-bottom:0;"><strong>Why It Sticks:</strong> Because Elena automates that $920 transfer on payday morning, she can spend her remaining Wants money guilt-free without checking a budget app every night.</p>
+    </div>
+
+    <h2>How to Adjust If You Live in a High-Rent City (The 60/20/20 Rule)</h2>
+    <p>In cities like New York, Seattle, Boston, or San Diego, keeping housing and bills under 50% on a starter salary is tough. When rent pushes your Needs bucket to 55%–60%, trim the <strong>Wants bucket down to 20%</strong> rather than cutting your 20% Savings bucket—your future self still needs that 20% compounding engine.</p>
+
+    <h2>3 Quick Ways to Automate This System Today</h2>
+    <ol>
+      <li><strong>Split Direct Deposit at Payroll:</strong> Most US employers let you route 20% of each paycheck directly into a separate high-yield savings account before you ever see it in checking.</li>
+      <li><strong>Attack High-APR Card Debt With the 20% Bucket:</strong> If you carry credit card debt above 20% APR, use your 20% bucket (alongside a <a href="best-zero-apr-balance-transfer-credit-cards-usa-2027.html">0% APR balance transfer strategy</a>) to wipe out the balance before aggressive stock investing.</li>
+      <li><strong>Keep Credit Utilization Low Automatically:</strong> Put fixed Needs like your phone bill on one no-annual-fee card with full autopay enabled—following the habits in our <a href="how-to-build-750-credit-score-from-scratch-us-2027.html">750+ credit score roadmap</a>.</li>
+    </ol>
+
+    <div class="related-box">
+      <h3>More Practical US Money Tools on SmartUSGuide</h3>
+      <ul>
+        <li><a href="emergency-fund-calculator-rule-usa-2027.html">How Much Emergency Fund Do You Need in 2027? (3-to-6 Month Rule + Calculator)</a></li>
+        <li><a href="roth-ira-vs-401k-beginners-usa-2027.html">Roth IRA vs. 401(k) for Beginners in 2027: Which Should You Fund First?</a></li>
+        <li><a href="best-zero-apr-balance-transfer-credit-cards-usa-2027.html">How 0% APR Balance Transfer Credit Cards Work in 2027 (Payoff Guide + Calculator)</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>Disclaimer:</strong> SmartUSGuide provides educational personal finance content for informational purposes only and is not licensed financial, legal, or tax advice.</p>
+    <p>&copy; 2026 SmartUSGuide. All rights reserved.</p>
+    <p>
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="about.html">About</a> &nbsp;|&nbsp;
+      <a href="contact.html">Contact</a> &nbsp;|&nbsp;
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </p>
+  </footer>
+
+  <script>
+    function calcSplit() {
+      var net = parseFloat(document.getElementById("netPay").value) || 0;
+      var mode = document.getElementById("costMode").value;
+      var needsPct = mode === "highrent" ? 0.60 : 0.50;
+      var wantsPct = mode === "highrent" ? 0.20 : 0.30;
+      var savePct = 0.20;
+
+      var needs = Math.round(net * needsPct);
+      var wants = Math.round(net * wantsPct);
+      var save = Math.round(net * savePct);
+
+      document.getElementById("splitResult").innerHTML =
+        "<strong>" + (needsPct * 100) + "% Essential Needs:</strong> $" + needs.toLocaleString("en-US") + "/month<br />" +
+        "<strong>" + (wantsPct * 100) + "% Flexible Wants:</strong> $" + wants.toLocaleString("en-US") + "/month<br />" +
+        "<strong>20% Savings &amp; Extra Debt Payoff:</strong> $" + save.toLocaleString("en-US") + "/month";
+    }
+  </script>
+</body>
+  </html>
+  
