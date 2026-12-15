@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-     {
+       {
+    title: "The 50/30/20 Budget Rule in 2027: How to Split a US Paycheck (+ Calculator)",
+    url: "50-30-20-budget-rule-paycheck-calculator-usa-2027.html",
+    category: "Personal Finance",
+    date: "2026-12-16",
+    summary: "Split your 2027 after-tax US paycheck with an interactive 50/30/20 calculator, a real Denver $4,600/month breakdown, and high-rent city adjustments."
+  },
+  {
     title: "How 0% APR Balance Transfer Credit Cards Work in 2027 (Payoff Guide + Calculator)",
     url: "best-zero-apr-balance-transfer-credit-cards-usa-2027.html",
     category: "Credit Cards",
