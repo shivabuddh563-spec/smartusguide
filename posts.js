@@ -1,4 +1,11 @@
 const BLOG_POSTS = [
+    {
+    title: "Roth IRA vs. 401(k) for Beginners in 2027: Which Should You Fund First?",
+    url: "roth-ira-vs-401k-beginners-usa-2027.html",
+    category: "Personal Finance",
+    date: "2026-12-15",
+    summary: "Compare 2027 Roth IRA and 401(k) tax rules, employer match math, and a step-by-step US beginner order of operations with a real paycheck example."
+  },
   {
     title: "How to Build a 750 Credit Score From Scratch in the US (2027 Roadmap)",
     url: "how-to-build-750-credit-score-from-scratch-us-2027.html",
