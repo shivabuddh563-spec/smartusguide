@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-        {
+          {
+    title: "Term Life vs. Whole Life Insurance in 2027: Which Makes Sense in the USA? (+ Calculator)",
+    url: "term-life-vs-whole-life-insurance-usa-2027.html",
+    category: "Personal Finance",
+    date: "2026-12-16",
+    summary: "Compare 2027 US Term Life vs. Whole Life insurance monthly costs, cash value rules, and estimate your family's coverage need with our free DIME calculator."
+  },
+  {
     title: "HSA vs. FSA in 2027: Which Medical Tax Account Saves More Money? (+ Calculator)",
     url: "hsa-vs-fsa-explained-usa-2027.html",
     category: "Personal Finance",
