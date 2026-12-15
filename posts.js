@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-       {
+        {
+    title: "HSA vs. FSA in 2027: Which Medical Tax Account Saves More Money? (+ Calculator)",
+    url: "hsa-vs-fsa-explained-usa-2027.html",
+    category: "Personal Finance",
+    date: "2026-12-16",
+    summary: "Compare 2027 HSA vs. FSA rules, rollover limits, triple tax advantages, and calculate your estimated federal and FICA tax savings on medical spending."
+  },
+  {
     title: "The 50/30/20 Budget Rule in 2027: How to Split a US Paycheck (+ Calculator)",
     url: "50-30-20-budget-rule-paycheck-calculator-usa-2027.html",
     category: "Personal Finance",
