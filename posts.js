@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-    {
+      {
+    title: "How Much Emergency Fund Do You Need in 2027? (3-to-6 Month Rule + Calculator)",
+    url: "emergency-fund-calculator-rule-usa-2027.html",
+    category: "Personal Finance",
+    date: "2026-12-15",
+    summary: "Calculate your exact 3-to-6 month US emergency fund target for 2027 with an interactive calculator, real Austin household budget breakdown, and safe parking tips."
+  },
+  {
     title: "Roth IRA vs. 401(k) for Beginners in 2027: Which Should You Fund First?",
     url: "roth-ira-vs-401k-beginners-usa-2027.html",
     category: "Personal Finance",
