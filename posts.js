@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-      {
+     {
+    title: "How 0% APR Balance Transfer Credit Cards Work in 2027 (Payoff Guide + Calculator)",
+    url: "best-zero-apr-balance-transfer-credit-cards-usa-2027.html",
+    category: "Credit Cards",
+    date: "2026-12-15",
+    summary: "Compare 2027 0% intro APR balance transfer cards, calculate 3% vs. 5% transfer fee math, and see how a real US payoff plan saves over $1,300 in interest."
+  },
+  {
     title: "How Much Emergency Fund Do You Need in 2027? (3-to-6 Month Rule + Calculator)",
     url: "emergency-fund-calculator-rule-usa-2027.html",
     category: "Personal Finance",
