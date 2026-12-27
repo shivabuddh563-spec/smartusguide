@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-          {
+         {
+  title: "Where to Keep Your Emergency Fund in 2027: HYSA vs. Money Market vs. CD",
+  url: "where-to-keep-emergency-fund-usa-2027.html",
+  category: "Personal Finance",
+  date: "2026-12-27",
+  description: "Compare High-Yield Savings Accounts, Money Market Accounts, and CDs for your emergency fund in 2027—with a real-life $10,000 example, CD ladder plan, and live interest calculator."
+},
+{
     title: "Term Life vs. Whole Life Insurance in 2027: Which Makes Sense in the USA? (+ Calculator)",
     url: "term-life-vs-whole-life-insurance-usa-2027.html",
     category: "Personal Finance",
