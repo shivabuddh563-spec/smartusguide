@@ -1,52 +1,59 @@
 const BLOG_POSTS = [
-         {
-  title: "Where to Keep Your Emergency Fund in 2027: HYSA vs. Money Market vs. CD",
-  url: "where-to-keep-emergency-fund-usa-2027.html",
-  category: "Personal Finance",
-  date: "2026-12-27",
-  description: "Compare High-Yield Savings Accounts, Money Market Accounts, and CDs for your emergency fund in 2027—with a real-life $10,000 example, CD ladder plan, and live interest calculator."
-},
-{
+  {
+    title: "Where to Keep Your Emergency Fund in 2027: HYSA vs. Money Market vs. CD",
+    url: "where-to-keep-emergency-fund-usa-2027.html",
+    category: "Personal Finance",
+    date: "Dec 27, 2026",
+    readTime: "8 min read",
+    excerpt: "Compare High-Yield Savings Accounts, Money Market Accounts, and CDs for your emergency fund in 2027—with a real-life $10,000 example, CD ladder plan, and live interest calculator."
+  },
+  {
     title: "Term Life vs. Whole Life Insurance in 2027: Which Makes Sense in the USA? (+ Calculator)",
     url: "term-life-vs-whole-life-insurance-usa-2027.html",
     category: "Personal Finance",
-    date: "2026-12-16",
-    summary: "Compare 2027 US Term Life vs. Whole Life insurance monthly costs, cash value rules, and estimate your family's coverage need with our free DIME calculator."
+    date: "Dec 16, 2026",
+    readTime: "7 min read",
+    excerpt: "Compare 2027 US Term Life vs. Whole Life insurance monthly costs, cash value rules, and estimate your family's coverage need with our free DIME calculator."
   },
   {
     title: "HSA vs. FSA in 2027: Which Medical Tax Account Saves More Money? (+ Calculator)",
     url: "hsa-vs-fsa-explained-usa-2027.html",
     category: "Personal Finance",
-    date: "2026-12-16",
-    summary: "Compare 2027 HSA vs. FSA rules, rollover limits, triple tax advantages, and calculate your estimated federal and FICA tax savings on medical spending."
+    date: "Dec 16, 2026",
+    readTime: "7 min read",
+    excerpt: "Compare 2027 HSA vs. FSA rules, rollover limits, triple tax advantages, and calculate your estimated federal and FICA tax savings on medical spending."
   },
   {
     title: "The 50/30/20 Budget Rule in 2027: How to Split a US Paycheck (+ Calculator)",
     url: "50-30-20-budget-rule-paycheck-calculator-usa-2027.html",
     category: "Personal Finance",
-    date: "2026-12-16",
-    summary: "Split your 2027 after-tax US paycheck with an interactive 50/30/20 calculator, a real Denver $4,600/month breakdown, and high-rent city adjustments."
+    date: "Dec 16, 2026",
+    readTime: "6 min read",
+    excerpt: "Split your 2027 after-tax US paycheck with an interactive 50/30/20 calculator, a real Denver $4,600/month breakdown, and high-rent city adjustments."
   },
   {
     title: "How 0% APR Balance Transfer Credit Cards Work in 2027 (Payoff Guide + Calculator)",
     url: "best-zero-apr-balance-transfer-credit-cards-usa-2027.html",
     category: "Credit Cards",
-    date: "2026-12-15",
-    summary: "Compare 2027 0% intro APR balance transfer cards, calculate 3% vs. 5% transfer fee math, and see how a real US payoff plan saves over $1,300 in interest."
+    date: "Dec 15, 2026",
+    readTime: "7 min read",
+    excerpt: "Compare 2027 0% intro APR balance transfer cards, calculate 3% vs. 5% transfer fee math, and see how a real US payoff plan saves over $1,300 in interest."
   },
   {
     title: "How Much Emergency Fund Do You Need in 2027? (3-to-6 Month Rule + Calculator)",
     url: "emergency-fund-calculator-rule-usa-2027.html",
     category: "Personal Finance",
-    date: "2026-12-15",
-    summary: "Calculate your exact 3-to-6 month US emergency fund target for 2027 with an interactive calculator, real Austin household budget breakdown, and safe parking tips."
+    date: "Dec 15, 2026",
+    readTime: "6 min read",
+    excerpt: "Calculate your exact 3-to-6 month US emergency fund target for 2027 with an interactive calculator, real Austin household budget breakdown, and safe parking tips."
   },
   {
     title: "Roth IRA vs. 401(k) for Beginners in 2027: Which Should You Fund First?",
     url: "roth-ira-vs-401k-beginners-usa-2027.html",
     category: "Personal Finance",
-    date: "2026-12-15",
-    summary: "Compare 2027 Roth IRA and 401(k) tax rules, employer match math, and a step-by-step US beginner order of operations with a real paycheck example."
+    date: "Dec 15, 2026",
+    readTime: "7 min read",
+    excerpt: "Compare 2027 Roth IRA and 401(k) tax rules, employer match math, and a step-by-step US beginner order of operations with a real paycheck example."
   },
   {
     title: "How to Build a 750 Credit Score From Scratch in the US (2027 Roadmap)",
@@ -185,4 +192,3 @@ const BLOG_POSTS = [
     excerpt: "Compare the top genuinely free federal and state tax filing platforms available to US taxpayers for the 2027 filing season."
   }
 ];
-    
