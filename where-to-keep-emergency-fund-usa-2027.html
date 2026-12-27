@@ -29,15 +29,30 @@
     header {
       background: #0f172a;
       color: #fff;
-      padding: 18px 20px;
+      padding: 14px 12px;
       text-align: center;
     }
-    header a {
+    header .brand {
       color: #fff;
       text-decoration: none;
       font-weight: 700;
       font-size: 1.2rem;
       letter-spacing: 0.4px;
+      display: block;
+      margin-bottom: 8px;
+    }
+    header nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: nowrap;
+      gap: 16px;
+      font-size: 0.9rem;
+    }
+    header nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
     }
     .container {
       max-width: 840px;
@@ -164,12 +179,30 @@
     .related-box a { color: var(--primary); font-weight: 600; text-decoration: none; }
     .related-box a:hover { text-decoration: underline; }
     footer {
+      background: #0f172a;
+      color: #cbd5e1;
       text-align: center;
-      padding: 26px 16px;
+      padding: 28px 16px;
+      margin-top: 40px;
       font-size: 0.88rem;
-      color: var(--muted);
+      line-height: 1.6;
     }
-    footer a { color: var(--primary); text-decoration: none; margin: 0 8px; }
+    footer p {
+      color: #94a3b8;
+      margin: 0 auto 12px;
+      max-width: 720px;
+    }
+    footer .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+    footer a {
+      color: #e2e8f0;
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
     @media (max-width: 600px) {
       .container { margin: 12px; padding: 20px 16px; }
       h1 { font-size: 1.55rem; }
@@ -180,7 +213,13 @@
 </head>
 <body>
   <header>
-    <a href="https://shivabuddh563-spec.github.io/smartusguide/">SmartUSGuide</a>
+    <a class="brand" href="https://shivabuddh563-spec.github.io/smartusguide/">SmartUSGuide</a>
+    <nav>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/">Home</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/about.html">About</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/contact.html">Contact</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/privacy-policy.html">Privacy</a>
+    </nav>
   </header>
 
   <main class="container">
@@ -356,13 +395,15 @@
   </main>
 
   <footer>
-    <p>© 2027 SmartUSGuide • Educational content only, not personalized financial or tax advice.</p>
-    <p>
+    <p><strong>Disclaimer:</strong> SmartUSGuide provides educational personal finance content for informational purposes only and is not licensed financial, legal, or tax advice.</p>
+    <p style="color:#cbd5e1;">© 2026 SmartUSGuide. All rights reserved.</p>
+    <div class="footer-links">
       <a href="https://shivabuddh563-spec.github.io/smartusguide/">Home</a>
       <a href="https://shivabuddh563-spec.github.io/smartusguide/about.html">About</a>
-      <a href="https://shivabuddh563-spec.github.io/smartusguide/privacy-policy.html">Privacy Policy</a>
       <a href="https://shivabuddh563-spec.github.io/smartusguide/contact.html">Contact</a>
-    </p>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/privacy-policy.html">Privacy Policy</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/disclaimer.html">Disclaimer</a>
+    </div>
   </footer>
 
   <script>
