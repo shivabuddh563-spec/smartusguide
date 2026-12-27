@@ -25,38 +25,33 @@
       line-height: 1.75;
     }
     header {
-      background: var(--primary);
+      background: #0f172a;
       color: #fff;
-      padding: 1rem 1.25rem;
-      position: sticky;
-      top: 0;
-      z-index: 100;
+      padding: 14px 12px;
+      text-align: center;
     }
-    .nav-wrap {
-      max-width: 920px;
-      margin: 0 auto;
+    header .brand {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.4px;
+      display: block;
+      margin-bottom: 8px;
+    }
+    header nav {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.75rem;
+      justify-content: center;
+      flex-wrap: nowrap;
+      gap: 16px;
+      font-size: 0.9rem;
     }
-    .brand {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: #fff;
+    header nav a {
+      color: #e2e8f0;
       text-decoration: none;
-      letter-spacing: -0.02em;
-    }
-    .brand span { color: #60a5fa; }
-    nav a {
-      color: #cbd5e1;
-      text-decoration: none;
-      margin-left: 1rem;
-      font-size: 0.92rem;
       font-weight: 500;
+      white-space: nowrap;
     }
-    nav a:hover { color: #fff; }
     main {
       max-width: 860px;
       margin: 2rem auto;
@@ -144,18 +139,30 @@
       padding: 1rem 0;
     }
     footer {
-      max-width: 860px;
-      margin: 2rem auto 3rem;
+      background: #0f172a;
+      color: #cbd5e1;
       text-align: center;
-      color: var(--muted);
+      padding: 28px 16px;
+      margin-top: 40px;
       font-size: 0.88rem;
-      padding: 0 1rem;
+      line-height: 1.6;
+    }
+    footer p {
+      color: #94a3b8;
+      margin: 0 auto 12px;
+      max-width: 720px;
+    }
+    footer .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
     }
     footer a {
-      color: var(--accent);
+      color: #e2e8f0;
       text-decoration: none;
-      margin: 0 0.5rem;
     }
+    footer a:hover { text-decoration: underline; }
     @media (max-width: 600px) {
       h1 { font-size: 1.55rem; }
       main { padding: 1.5rem 1.15rem; margin: 1rem; }
@@ -181,15 +188,13 @@
 </head>
 <body>
   <header>
-    <div class="nav-wrap">
-      <a href="index.html" class="brand">Smart<span>US</span>Guide</a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="privacy-policy.html">Privacy</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
+    <a class="brand" href="https://shivabuddh563-spec.github.io/smartusguide/">SmartUSGuide</a>
+    <nav>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/">Home</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/about.html">About</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/contact.html">Contact</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/privacy-policy.html">Privacy</a>
+    </nav>
   </header>
 
   <main>
@@ -312,15 +317,15 @@
   </main>
 
   <footer>
-    <p><strong>Editorial Disclosure:</strong> SmartUSGuide provides independent educational information on US personal finance and technology. We are not a financial advisor or credit counseling agency.</p>
-    <p style="margin-top:0.5rem;">
-      <a href="index.html">Home</a> |
-      <a href="about.html">About Us</a> |
-      <a href="privacy-policy.html">Privacy Policy</a> |
-      <a href="disclaimer.html">Disclaimer</a> |
-      <a href="contact.html">Contact</a>
-    </p>
+    <p><strong>Disclaimer:</strong> SmartUSGuide provides educational personal finance content for informational purposes only and is not licensed financial, legal, or tax advice.</p>
+    <p style="color:#cbd5e1;">© 2026 SmartUSGuide. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/">Home</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/about.html">About</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/contact.html">Contact</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/privacy-policy.html">Privacy Policy</a>
+      <a href="https://shivabuddh563-spec.github.io/smartusguide/disclaimer.html">Disclaimer</a>
+    </div>
   </footer>
 </body>
-      </html>
-  
+</html>
