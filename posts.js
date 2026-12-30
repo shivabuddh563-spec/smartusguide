@@ -1,4 +1,12 @@
 const BLOG_POSTS = [
+    {
+    title: "How Much Emergency Fund for a Single Income Household in 2027 (+ Calculator)",
+    url: "single-income-emergency-fund-usa-2027.html",
+    category: "Personal Finance",
+    date: "2026-12-30",
+    readTime: "8 min read",
+    excerpt: "Living on one paycheck in the USA? Calculate your exact 6-to-12 month single-income emergency fund target for 2027 and keep your cash safe."
+  },
   {
     title: "Where to Keep Your Emergency Fund in 2027: HYSA vs. Money Market vs. CD",
     url: "where-to-keep-emergency-fund-usa-2027.html",
