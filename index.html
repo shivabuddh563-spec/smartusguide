@@ -75,7 +75,7 @@
     .hero {
       background: linear-gradient(135deg, var(--navy) 0%, #1e3a5f 100%);
       color: #fff;
-      padding: 48px 18px 44px;
+      padding: 46px 18px 42px;
       text-align: center;
     }
     .hero-inner {
@@ -110,8 +110,8 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 18px;
-      font-size: 0.86rem;
+      gap: 12px;
+      font-size: 0.85rem;
       color: #e2e8f0;
     }
     .hero-stats span {
@@ -153,48 +153,103 @@
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 20px;
+      gap: 22px;
     }
     .post-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       text-decoration: none;
       color: inherit;
-      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
     .post-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
     }
+
+    /* Editorial Big-Site Style Banner */
     .card-banner {
-      background: linear-gradient(120deg, var(--navy) 0%, #0f4c5c 100%);
+      position: relative;
+      height: 112px;
       padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #fff;
+      overflow: hidden;
+    }
+    /* Subtle grid/dot texture like NerdWallet / Stripe */
+    .card-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+      background-size: 16px 16px;
+      pointer-events: none;
+    }
+    /* Subtle glowing orb in corner */
+    .card-banner::after {
+      content: "";
+      position: absolute;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      top: -35px;
+      right: -25px;
+      pointer-events: none;
+    }
+    .banner-finance {
+      background: linear-gradient(135deg, #0f172a 0%, #065f46 100%);
+    }
+    .banner-ai {
+      background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+    }
+    .banner-career {
+      background: linear-gradient(135deg, #0f172a 0%, #4338ca 100%);
+    }
+    .banner-top {
+      position: relative;
+      z-index: 1;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      color: #fff;
     }
     .card-cat {
-      background: rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(4px);
       font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.6px;
       padding: 4px 10px;
       border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.15);
     }
     .card-year {
-      font-size: 0.76rem;
-      color: #6ee7b7;
-      font-weight: 700;
+      font-size: 0.78rem;
+      color: #a7f3d0;
+      font-weight: 800;
+      letter-spacing: 0.5px;
     }
+    .banner-label {
+      position: relative;
+      z-index: 1;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.92);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
     .card-body {
-      padding: 18px;
+      padding: 20px 18px 18px;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -360,6 +415,18 @@
     const postsGrid = document.getElementById('postsGrid');
     const filterButtons = document.querySelectorAll('.filter-btn');
 
+    function getBannerStyle(cat) {
+      const c = (cat || '').toLowerCase();
+      if (c.includes('ai') || c.includes('tech')) return { cls: 'banner-ai', label: 'AI & Productivity Guide' };
+      if (c.includes('career') || c.includes('side')) return { cls: 'banner-career', label: 'Career & Income Playbook' };
+      return { cls: 'banner-finance', label: 'US Money & Tax Guide' };
+    }
+
+    function extractYear(dateStr) {
+      const match = String(dateStr || '').match(/\b(202[4-9]|203\d)\b/);
+      return match ? match[1] : '2027';
+    }
+
     function renderPosts(category) {
       if (typeof BLOG_POSTS === 'undefined' || !Array.isArray(BLOG_POSTS)) {
         postsGrid.innerHTML = '<p style="text-align:center;color:#64748b;grid-column:1/-1;">Unable to load guides right now. Please refresh.</p>';
@@ -376,14 +443,18 @@
       }
 
       postsGrid.innerHTML = filtered.map(post => {
-        const yearMatch = (post.date || '2027').slice(0, 4);
+        const year = extractYear(post.date);
+        const banner = getBannerStyle(post.category);
         const excerpt = post.excerpt || 'Read the full 2027 guide on SmartUSGuide.';
         const readTime = post.readTime || '7 min read';
         return `
           <a class="post-card" href="${post.url}">
-            <div class="card-banner">
-              <span class="card-cat">${post.category || 'Guide'}</span>
-              <span class="card-year">${yearMatch}</span>
+            <div class="card-banner ${banner.cls}">
+              <div class="banner-top">
+                <span class="card-cat">${post.category || 'Guide'}</span>
+                <span class="card-year">${year}</span>
+              </div>
+              <div class="banner-label">&#9679; ${banner.label}</div>
             </div>
             <div class="card-body">
               <h2 class="card-title">${post.title}</h2>
