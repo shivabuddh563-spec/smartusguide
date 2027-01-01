@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
-    {
+      {
+    title: "Can You Open a Roth IRA at 18 with a Part-Time Job in 2027? (+ Calculator)",
+    url: "roth-ira-at-18-part-time-job-usa-2027.html",
+    category: "Personal Finance",
+    date: "2027-01-01",
+    readTime: "8 min read",
+    excerpt: "Yes, you can open a Roth IRA at 18 with a part-time job in 2027. Learn the exact IRS earned income rule, $7,500 limit, and calculate your tax-free growth."
+  },
+  {
     title: "How Much Emergency Fund for a Single Income Household in 2027 (+ Calculator)",
     url: "single-income-emergency-fund-usa-2027.html",
     category: "Personal Finance",
