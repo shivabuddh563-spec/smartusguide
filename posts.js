@@ -1,5 +1,13 @@
 const BLOG_POSTS = [
-      {
+        {
+    title: "How to Pay Off $5,000 Credit Card Debt on a Low Income in 2027 (+ Calculator)",
+    url: "pay-off-5000-credit-card-debt-low-income-2027.html",
+    category: "Personal Finance",
+    date: "2027-01-02",
+    readTime: "8 min read",
+    excerpt: "Stuck with $5,000 in credit card debt on a tight paycheck? Use our 2027 payoff calculator and Avalanche vs. Snowball plan to clear it faster."
+  },
+  {
     title: "Can You Open a Roth IRA at 18 with a Part-Time Job in 2027? (+ Calculator)",
     url: "roth-ira-at-18-part-time-job-usa-2027.html",
     category: "Personal Finance",
